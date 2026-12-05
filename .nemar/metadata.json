@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "dataset_id": "on008836",
-  "source": "openneuro",
-  "source_id": "ds008836",
+  "pipeline_stage": "validated",
   "title": "Heartbeat-evoked responses and self-reported meditative depth in Vipassana practitioners",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Cannard, C.": {},
     "Nath, M.": {},
@@ -18,29 +18,85 @@
     "Cahn, B.R.": {},
     "Khalsa, S.": {},
     "Sacchet, M.D.": {},
-    "Reggente, N.": {}
+    "Reggente, N.": {
+      "orcid": "0000-0002-0511-9962"
+    }
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008836.v1.0.3",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008836",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008836",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.bpsgos.2024.100402",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
-  ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.10.0",
-  "recording_modality": [
-    "eeg"
-  ],
-  "datatypes": [
-    "eeg"
   ],
   "funding_references": [
     {
       "funder_name": "Tiny Blue Dot Foundation grant to N.R."
+    },
+    {
+      "funder_name": "Tiny Blue Dot Foundation"
     }
   ],
-  "acknowledgements": "We gratefully acknowledge our study participants and the research team, including Geena Wang, Caitlin Lynch, Pollyanna Esaghoolian, and Amirvala Tavakoli. Valuable contributions came from University of California, Los Angeles interns: Mackenzie Drury, Gina Jackson, Elizabeth Gukasyan, Gianna Narula, Kelly Vu, Gwyneth Schoebaum, Inessa Sevantsian, Teresa Garcia, Charlotte Kehinde Adetoun, Asli Sara Bilgili, Montana James, and Aylah Karim. We also extend thanks to Intheon, Inc. (San Diego, CA) for their contributions to the overarching software infrastructure that permitted this data collection."
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "36 B (1 files)"
+  ],
+  "formats": [
+    ".fdt",
+    ".json",
+    ".m",
+    ".md",
+    ".set",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "Multimodal recordings from experienced Vipassana meditators, comprising 64-channel EEG, electrocardiography, respiration, electromyography and electrodermal activity. Each participant completed two sessions of meditation blocks with repeated self-reports of meditative depth and confidence. The dataset supports analysis of heartbeat-evoked responses across reported meditation depth. It contains raw recordings only, along with questionnaire data.",
+  "methods_description": "EEG was recorded with a dual BrainAmp DC 64-channel system (500 Hz, online reference FCz, ground AFz). Physiological signals (EMG, ECG, respiration, EDA) were recorded with a Cognionics Aim II. All streams were synchronized with the Lab Streaming Layer, saved as XDF, and converted to BIDS. Each session included six eyes-closed blocks, with depth and confidence ratings given by clicker, and questionnaires completed via Castor ePRO.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Meditation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
+    },
+    {
+      "term": "Vipassana"
+    },
+    {
+      "term": "heartbeat-evoked potentials"
+    },
+    {
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+    },
+    {
+      "term": "meditative depth"
+    },
+    {
+      "term": "interoception"
+    }
+  ],
+  "source_hash": "c288cc19c201fb36ff444174248e92dc0d37c8fcbeb52124571afc6298aed5d9"
 }
