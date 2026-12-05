@@ -1,0 +1,46 @@
+{
+  "version": "2.0",
+  "dataset_id": "on008836",
+  "source": "openneuro",
+  "source_id": "ds008836",
+  "title": "Heartbeat-evoked responses and self-reported meditative depth in Vipassana practitioners",
+  "authors": {
+    "Cannard, C.": {},
+    "Nath, M.": {},
+    "Becattini, V.": {},
+    "Laukkonen, R.E.": {},
+    "Ganesan, S.": {},
+    "Hanley, A.": {},
+    "Holecek, A.": {},
+    "Simonian, N.": {},
+    "Lifshitz, M.": {},
+    "Schoeller, F.": {},
+    "Cahn, B.R.": {},
+    "Khalsa, S.": {},
+    "Sacchet, M.D.": {},
+    "Reggente, N.": {}
+  },
+  "license": "CC0",
+  "dataset_type": "raw",
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds008836.v1.0.3",
+      "identifier_type": "DOI",
+      "relation_type": "IsIdenticalTo"
+    }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.10.0",
+  "recording_modality": [
+    "eeg"
+  ],
+  "datatypes": [
+    "eeg"
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Tiny Blue Dot Foundation grant to N.R."
+    }
+  ],
+  "acknowledgements": "We gratefully acknowledge our study participants and the research team, including Geena Wang, Caitlin Lynch, Pollyanna Esaghoolian, and Amirvala Tavakoli. Valuable contributions came from University of California, Los Angeles interns: Mackenzie Drury, Gina Jackson, Elizabeth Gukasyan, Gianna Narula, Kelly Vu, Gwyneth Schoebaum, Inessa Sevantsian, Teresa Garcia, Charlotte Kehinde Adetoun, Asli Sara Bilgili, Montana James, and Aylah Karim. We also extend thanks to Intheon, Inc. (San Diego, CA) for their contributions to the overarching software infrastructure that permitted this data collection."
+}
