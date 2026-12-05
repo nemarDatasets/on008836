@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on008836-blue)](https://doi.org/10.82901/nemar.on008836)
+
 # Heartbeat-evoked responses and self-reported meditative depth
 
 EEG (64 channels), electrocardiography, respiration, electromyography and
