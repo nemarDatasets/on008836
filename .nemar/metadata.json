@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Heartbeat-evoked responses and self-reported meditative depth in Vipassana practitioners",
+  "description": "This dataset contains raw 64-channel EEG together with electrocardiography, respiration, electromyography and electrodermal activity recorded from experienced Vipassana meditators across two sessions. Participants meditated and repeatedly self-reported their meditative depth and confidence, with and without a sustained attention passive oddball sequence. It supports analysis of heartbeat-evoked responses across reported meditative depth and derives from the experiment described in Reggente et al. (2024).",
+  "methods_description": "EEG was recorded with a BrainAmp DC 64-channel system (500 Hz, online reference FCz, ground AFz, impedances below 10 kOhm). Physiological signals (EMG, respiration by bio-impedance, ECG, electrodermal activity) were recorded with a Cognionics Aim II. All streams were synchronized with NeuroPype over Lab Streaming Layer and saved as XDF, then converted to BIDS. Each of two sessions had six eyes-closed blocks, including two 35-minute meditation blocks with depth and confidence ratings by clicker.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -22,6 +24,33 @@
       "orcid": "0000-0002-0511-9962"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Meditation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
+    },
+    {
+      "term": "Vipassana"
+    },
+    {
+      "term": "heartbeat-evoked potential"
+    },
+    {
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+    },
+    {
+      "term": "meditative depth"
+    },
+    {
+      "term": "interoception"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008836.v1.0.3",
@@ -53,12 +82,12 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "67.66 GB (188 files)"
   ],
   "formats": [
     ".fdt",
@@ -68,35 +97,6 @@
     ".set",
     ".tsv",
     ".yml"
-  ],
-  "description": "Multimodal recordings from experienced Vipassana meditators, comprising 64-channel EEG, electrocardiography, respiration, electromyography and electrodermal activity. Each participant completed two sessions of meditation blocks with repeated self-reports of meditative depth and confidence. The dataset supports analysis of heartbeat-evoked responses across reported meditation depth. It contains raw recordings only, along with questionnaire data.",
-  "methods_description": "EEG was recorded with a dual BrainAmp DC 64-channel system (500 Hz, online reference FCz, ground AFz). Physiological signals (EMG, ECG, respiration, EDA) were recorded with a Cognionics Aim II. All streams were synchronized with the Lab Streaming Layer, saved as XDF, and converted to BIDS. Each session included six eyes-closed blocks, with depth and confidence ratings given by clicker, and questionnaires completed via Castor ePRO.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Meditation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
-    },
-    {
-      "term": "Vipassana"
-    },
-    {
-      "term": "heartbeat-evoked potentials"
-    },
-    {
-      "term": "Electrocardiography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
-    },
-    {
-      "term": "meditative depth"
-    },
-    {
-      "term": "interoception"
-    }
   ],
   "source_hash": "c288cc19c201fb36ff444174248e92dc0d37c8fcbeb52124571afc6298aed5d9"
 }
