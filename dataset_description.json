@@ -39,12 +39,13 @@
     "Reggente, N., Kothe, C., Brandmeyer, T., Hanada, G., Simonian, N., Mullen, S., et al. (2024). Decoding Depth of Meditation: EEG Insights from Expert Vipassana Practitioners. Biological Psychiatry Global Open Science, 100402. doi: 10.1016/j.bpsgos.2024.100402",
     "https://github.com/Institute-for-Advanced-Consciousness"
   ],
-  "DatasetDOI": "doi:10.18112/openneuro.ds008836.v1.0.3",
+  "DatasetDOI": "10.82901/nemar.on008836",
   "SourceDatasets": [
     {
       "DOI": "doi:10.18112/openneuro.ds008836.v1.0.3",
       "URL": "https://openneuro.org/datasets/ds008836/versions/1.0.3",
       "Version": "1.0.3"
     }
-  ]
+  ],
+  "Version": "1.0.0"
 }
