@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Heartbeat-evoked responses and self-reported meditative depth in Vipassana practitioners",
-  "description": "This dataset contains raw 64-channel EEG together with electrocardiography, respiration, electromyography and electrodermal activity recorded from experienced Vipassana meditators across two sessions. Participants meditated and repeatedly self-reported their meditative depth and confidence, with and without a sustained attention passive oddball sequence. It supports analysis of heartbeat-evoked responses across reported meditative depth and derives from the experiment described in Reggente et al. (2024).",
-  "methods_description": "EEG was recorded with a BrainAmp DC 64-channel system (500 Hz, online reference FCz, ground AFz, impedances below 10 kOhm). Physiological signals (EMG, respiration by bio-impedance, ECG, electrodermal activity) were recorded with a Cognionics Aim II. All streams were synchronized with NeuroPype over Lab Streaming Layer and saved as XDF, then converted to BIDS. Each of two sessions had six eyes-closed blocks, including two 35-minute meditation blocks with depth and confidence ratings by clicker.",
+  "description": "Multimodal recordings from experienced Vipassana meditators during two sessions of meditation with repeated self-reports of meditative depth. The dataset includes 64-channel EEG, electrocardiography, respiration, electromyography and electrodermal activity, along with questionnaires on mood and mindfulness. It supports analysis of heartbeat-evoked responses across reported meditative depth and contains raw recordings only.",
+  "methods_description": "EEG was recorded with a BrainAmp DC 64-channel system (500 Hz, online reference FCz, ground AFz). Physiological signals (EMG, ECG, respiration, EDA) were recorded with a Cognionics Aim II. All streams were synchronized via Lab Streaming Layer with NeuroPype and saved as XDF, then converted to BIDS. Each session had six eyes-closed blocks, including resting state, meditation with a passive oddball sequence, an active oddball task and silent meditation, with depth and confidence ratings given by clicker.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -48,7 +48,9 @@
       "term": "meditative depth"
     },
     {
-      "term": "interoception"
+      "term": "Mindfulness",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D064866"
     }
   ],
   "related_identifiers": [
@@ -98,5 +100,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c288cc19c201fb36ff444174248e92dc0d37c8fcbeb52124571afc6298aed5d9"
+  "source_hash": "ba56fea1c9f854c4db51fa999e28a675d2fc14f6ea05b3a323edbd9911480c8e"
 }
